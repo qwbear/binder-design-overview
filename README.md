@@ -1,6 +1,6 @@
 # binder design, as a funnel
 
-so, how does computational protein binder design actually work? here's a design campaign demo to show what i do :D \
+so, how does computational protein binder design actually work? here's a design campaign demo to show what i do :D 
 
 i work on a binder design pipeline in a bioengineering lab. 
 here is the general method 
